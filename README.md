@@ -2,10 +2,6 @@
 
 <img src="./assets/chronooptics-banner.svg" width="100%" alt="ChronoOptics — Windows 视频播放器">
 
-**为每一帧，留出更多可能。**
-
-面向 Windows 的可定制视频播放器
-
 <br><br>
 
 <img alt="Version 0.1.32" src="https://img.shields.io/badge/VERSION-0.1.32-48E5D0?style=for-the-badge&labelColor=111827">
