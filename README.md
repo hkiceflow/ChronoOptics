@@ -31,52 +31,16 @@
 
 ## 快速开始
 
-1. 从仓库的 **Releases** 页面下载 `chronooptics-0.1.32-portable.zip`。
-2. 将压缩包完整解压到可写目录。
-3. 运行 `chronooptics.exe`。
-4. 将媒体文件拖入窗口，或使用打开命令开始播放。
-
-建议不要直接从压缩包内运行程序，也不要单独移动可执行文件。程序的便携配置保存在旁边的 `portable_config` 目录中。
+<img src="./assets/quick-start.svg" width="100%" alt="ChronoOptics 快速开始">
 
 ## 系统要求
 
-- Windows 10 21H2 x64 或更新版本
-- 兼容的 x64 显卡及驱动
-- 如果程序提示缺少 .NET，请安装 .NET 8 Desktop Runtime x64
-
-具体渲染能力和性能取决于设备、驱动与当前配置。
+<img src="./assets/system-requirements.svg" width="100%" alt="ChronoOptics 系统要求">
 
 ## 配置与定制
 
-ChronoOptics 提供独立配置目录 `portable_config/`。除了自身选项外，也兼容 mpv 配置文件格式。
-
-| 文件或目录 | 用途 |
-| :--- | :--- |
-| `mpv.conf` | 兼容的播放与画面配置 |
-| `input.conf` | 快捷键与右键菜单 |
-| `profiles.conf` | 配置预设与条件 profile |
-| `co.conf` | ChronoOptics 自身选项 |
-| `shader-chain.conf` | 着色器链配置 |
-| `scripts/` | 脚本 |
-| `shaders/` | 着色器 |
-| `shader-presets/` | 着色器参数预设 |
-| `themes/` | 界面主题 |
-| `fonts/` | 字幕字体 |
-| `icc/` | ICC 配置文件 |
-| `vs/` | 补帧脚本 |
-
-不同配置和扩展可能需要额外文件或依赖。建议先备份配置，再逐项调整；启用补帧或复杂画面处理前，也请留意系统负载。
+<img src="./assets/configuration.svg" width="100%" alt="ChronoOptics 配置与定制">
 
 ## 命令行
 
-```text
-chronooptics.exe [选项] [文件或 URL]
-
-  --config-dir=<目录>   指定配置目录
-  --no-config          不读取配置
-  --list-options       列出 ChronoOptics 选项
-  --list-properties    列出常用属性
-  --list-commands      列出常用命令
-  --default-player     打开默认播放器设置窗口
-  --diagnose[=秒]      播放指定秒数后导出诊断，默认 6 秒
-  --version            显示版本
+<img src="./assets/command-line.svg" width="100%" alt="ChronoOptics 命令行选项">
