@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">Command Line</title>
+  <desc id="desc">Available ChronoOptics command-line options</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08111d"/><stop offset="1" stop-color="#111a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#50e6d2"/><stop offset=".55" stop-color="#62baff"/><stop offset="1" stop-color="#aa84ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8c2e2" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="960" height="390" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="960" height="390" fill="url(#bg)"/>
+    <rect width="960" height="390" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="388" rx="17" fill="none" stroke="#506782" stroke-opacity=".55"/>
+
+    <circle cx="40" cy="39" r="4" fill="#53ecd6" filter="url(#glow)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="59" y="45" fill="#91a9c4" font-family="Consolas,monospace" font-size="13" letter-spacing="3">07 / COMMAND LINE</text>
+    <text x="38" y="94" fill="#f1f7ff" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="700">Command Line</text>
+    <path d="M38 111H922" stroke="#617a98" stroke-opacity=".35"/>
+    <path d="M38 111H164" stroke="#52e8d4" stroke-width="2"/>
+
+    <!-- 终端窗口 -->
+    <rect x="38" y="132" width="884" height="223" rx="10" fill="#080e18" stroke="#486581" stroke-opacity=".7"/>
+    <path d="M38 158V142Q38 132 48 132H912Q922 132 922 142V158Z" fill="#172336"/>
+    <circle cx="58" cy="145" r="4" fill="#ff7185"/>
+    <circle cx="74" cy="145" r="4" fill="#ffc36e"/>
+    <circle cx="90" cy="145" r="4" fill="#53e1c7"/>
+    <text x="112" y="149" fill="#8fa6c0" font-family="Consolas,monospace" font-size="11">CHRONOOPTICS / CLI</text>
+
+    <text x="58" y="184" fill="#6de9d5" font-family="Consolas,monospace" font-size="13">
+      <tspan fill="#a78dff">PS&gt;</tspan>
+      <tspan> chronooptics.exe [options] [file or URL]</tspan>
+    </text>
+    <circle cx="58" cy="206" r="3" fill="#5fe5d1"/>
+    <text x="73" y="210" fill="#93abc5" font-family="'Microsoft YaHei',sans-serif" font-size="11">Common options</text>
+
+    <g font-family="Consolas, 'Microsoft YaHei', monospace" font-size="12">
+      <text x="59" y="237" fill="#69e7d4">--config-dir=&lt;dir&gt;</text>
+      <text x="270" y="237" fill="#bdcada">Set config directory</text>
+
+      <text x="59" y="262" fill="#69e7d4">--no-config</text>
+      <text x="270" y="262" fill="#bdcada">Skip configuration</text>
+
+      <text x="59" y="287" fill="#69e7d4">--list-options</text>
+      <text x="270" y="287" fill="#bdcada">List player options</text>
+
+      <text x="59" y="312" fill="#69e7d4">--list-properties / --list-commands</text>
+      <text x="410" y="312" fill="#bdcada">List properties or commands</text>
+
+      <text x="520" y="237" fill="#69e7d4">--default-player</text>
+      <text x="685" y="237" fill="#bdcada">Default player settings</text>
+
+      <text x="520" y="262" fill="#69e7d4">--diagnose[=seconds]</text>
+      <text x="685" y="262" fill="#bdcada">Diagnostics (default: 6s)</text>
+
+      <text x="520" y="287" fill="#69e7d4">--version</text>
+      <text x="685" y="287" fill="#bdcada">Show version</text>
+    </g>
+
+    <text x="59" y="337" fill="#758da8" font-family="Consolas,monospace" font-size="11">
+      &gt; READY
+    </text>
+    <rect x="123" y="326" width="7" height="14" fill="#72ead8" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <path d="M38 370H922" stroke="url(#accent)" stroke-opacity=".5"/>
+    <path d="M38 370H178" stroke="url(#accent)" stroke-width="2" stroke-dasharray="40 100">
+      <animate attributeName="stroke-dashoffset" from="0" to="-140" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
