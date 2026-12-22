@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">核心功能</title>
+  <desc id="desc">ChronoOptics 的播放、补帧、画面处理、色彩管理、界面、文件浏览、播放记录和扩展能力</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08111d"/>
+      <stop offset="1" stop-color="#111a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#50e6d2"/>
+      <stop offset=".5" stop-color="#64b9ff"/>
+      <stop offset="1" stop-color="#a886ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8c2e2" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="960" height="500" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="960" height="500" fill="url(#bg)"/>
+    <rect width="960" height="500" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="498" rx="17" fill="none" stroke="#506782" stroke-opacity=".55"/>
+
+    <circle cx="42" cy="42" r="4" fill="#56ead7" filter="url(#glow)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="60" y="48" fill="#91a9c4" font-family="Consolas,monospace" font-size="13" letter-spacing="3">03 / FEATURE MATRIX</text>
+    <text x="38" y="99" fill="#f1f7ff" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="700">核心功能</text>
+    <path d="M38 115H922" stroke="#617a98" stroke-opacity=".35"/>
+    <path d="M38 115H156" stroke="#52e8d4" stroke-width="2"/>
+
+    <!-- 卡片 1 -->
+    <g>
+      <rect x="38" y="137" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M38 151V147Q38 137 48 137H160" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="70" cy="173" r="17" fill="#163039" stroke="#4fe6d3" stroke-opacity=".65"/>
+      <path d="M66 163L80 173L66 183Z" fill="#8af1df"/>
+      <text x="101" y="169" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">视频播放</text>
+      <text x="101" y="191" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">常见格式 · 硬件解码 · 字幕 · 网络媒体</text>
+    </g>
+
+    <!-- 卡片 2 -->
+    <g>
+      <rect x="496" y="137" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M496 151V147Q496 137 506 137H618" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="528" cy="173" r="17" fill="#172c38" stroke="#59d9e8" stroke-opacity=".65"/>
+      <path d="M518 173H538M522 167L518 173L522 179M534 167L538 173L534 179" fill="none" stroke="#9be9ef" stroke-width="1.5"/>
+      <text x="559" y="169" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">补帧</text>
+      <text x="559" y="191" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">默认关闭 · 可按设备与需求启用</text>
+    </g>
+
+    <!-- 卡片 3 -->
+    <g>
+      <rect x="38" y="225" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M38 239V235Q38 225 48 225H160" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="70" cy="261" r="17" fill="#20243b" stroke="#9d8bff" stroke-opacity=".7"/>
+      <path d="M60 267L66 254L71 264L76 249L81 267Z" fill="none" stroke="#c0aaff" stroke-width="1.5"/>
+      <text x="101" y="257" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">画面处理</text>
+      <text x="101" y="279" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">GLSL / HLSL 着色器 · 链 · 预设 · 诊断</text>
+    </g>
+
+    <!-- 卡片 4 -->
+    <g>
+      <rect x="496" y="225" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M496 239V235Q496 225 506 225H618" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="528" cy="261" r="17" fill="#30252c" stroke="#ffb875" stroke-opacity=".7"/>
+      <circle cx="528" cy="261" r="9" fill="none" stroke="#ffd091"/>
+      <path d="M528 248V252M528 270V274M515 261H519M537 261H541" stroke="#ffd091"/>
+      <text x="559" y="257" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">色彩管理</text>
+      <text x="559" y="279" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">ICC · 3D LUT · HDR · 色调映射</text>
+    </g>
+
+    <!-- 卡片 5 -->
+    <g>
+      <rect x="38" y="313" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M38 327V323Q38 313 48 313H160" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="70" cy="349" r="17" fill="#172d35" stroke="#59d8c8" stroke-opacity=".65"/>
+      <rect x="60" y="340" width="20" height="14" rx="2" fill="none" stroke="#9ae9dc"/>
+      <path d="M64 358H76M70 354V358" stroke="#9ae9dc"/>
+      <text x="101" y="345" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">播放界面</text>
+      <text x="101" y="367" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">自绘控制 · OSD · 右键菜单 · 设置中心</text>
+    </g>
+
+    <!-- 卡片 6 -->
+    <g>
+      <rect x="496" y="313" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M496 327V323Q496 313 506 313H618" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="528" cy="349" r="17" fill="#1a2639" stroke="#74baff" stroke-opacity=".7"/>
+      <path d="M518 343H538V357H518ZM518 347H538M524 343V357M532 343V357" fill="none" stroke="#a9d6ff"/>
+      <text x="559" y="345" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">文件浏览</text>
+      <text x="559" y="367" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">自然排序 · 常见媒体来源</text>
+    </g>
+
+    <!-- 卡片 7 -->
+    <g>
+      <rect x="38" y="401" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M38 415V411Q38 401 48 401H160" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="70" cy="437" r="17" fill="#2a2437" stroke="#ad91ff" stroke-opacity=".7"/>
+      <path d="M70 425V437L78 442" fill="none" stroke="#d0baff" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="101" y="433" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">播放记录</text>
+      <text x="101" y="455" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">断点续播 · 播放历史 · 书签</text>
+    </g>
+
+    <!-- 卡片 8 -->
+    <g>
+      <rect x="496" y="401" width="426" height="72" rx="10" fill="#101c2b" stroke="#526e8c" stroke-opacity=".5"/>
+      <path d="M496 415V411Q496 401 506 401H618" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <circle cx="528" cy="437" r="17" fill="#20303a" stroke="#80d5ce" stroke-opacity=".7"/>
+      <path d="M528 426L540 432V442L528 448L516 442V432Z" fill="none" stroke="#a5eee4"/>
+      <circle cx="528" cy="437" r="3" fill="#a5eee4"/>
+      <text x="559" y="433" fill="#eaf3ff" font-family="'Microsoft YaHei',sans-serif" font-size="17" font-weight="700">扩展与定制</text>
+      <text x="559" y="455" fill="#9fb3ca" font-family="'Microsoft YaHei',sans-serif" font-size="12">脚本 · 快捷键 · 条件配置 · 主题</text>
+    </g>
+
+    <!-- 底部扫描线 -->
+    <rect x="38" y="486" width="884" height="1.5" fill="#263b52"/>
+    <rect x="38" y="486" width="120" height="1.5" fill="url(#accent)">
+      <animate attributeName="x" values="38;802;38" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
