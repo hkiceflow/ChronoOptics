@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="960" height="270" viewBox="0 0 960 270"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Important Notes</title>
+  <desc id="desc">
+    Notes on errors, default player settings, and registry use.
+    Includes rotating radar, pulsing lights, and a full-width animated trail.
+  </desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11111D"/>
+      <stop offset="1" stop-color="#1B1721"/>
+    </linearGradient>
+
+    <linearGradient id="warning" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFCA78"/>
+      <stop offset="1" stop-color="#FF7188"/>
+    </linearGradient>
+
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFAD68" stop-opacity="0"/>
+      <stop offset=".65" stop-color="#FFBD78" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#FFF0C5"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none" stroke="#D7C2A5"
+            stroke-opacity=".045"/>
+    </pattern>
+
+    <filter id="glow"
+            x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frame">
+      <rect width="960" height="270" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- 背景与边框 -->
+    <rect width="960" height="270" fill="url(#background)"/>
+    <rect width="960" height="270" fill="url(#grid)"/>
+
+    <rect x="1" y="1" width="958" height="268" rx="17"
+          fill="none" stroke="#826C68" stroke-opacity=".55"/>
+
+    <path d="M1 48V18Q1 1 18 1H210"
+          fill="none" stroke="url(#warning)" stroke-width="2"/>
+
+    <!-- 左上警示图标 -->
+    <path d="M42 29L54 50H30Z"
+          fill="#FFBD69" fill-opacity=".09"
+          stroke="#FFCA78" stroke-width="1.5"/>
+    <path d="M42 36V42M42 46V47"
+          stroke="#FFE2AF" stroke-width="2"
+          stroke-linecap="round"/>
+
+    <!-- 清晰可见的扩散光圈 -->
+    <circle cx="42" cy="40" r="15"
+            fill="none" stroke="#FFC477" stroke-width="1.5">
+      <animate attributeName="r"
+               values="15;29"
+               dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+               values=".9;0"
+               dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="76" y="46"
+          fill="#C9B7A8"
+          font-family="Consolas, 'Courier New', monospace"
+          font-size="13" letter-spacing="3">
+      02 / IMPORTANT NOTES
+    </text>
+
+    <text x="38" y="91"
+          fill="#FFF4E9"
+          font-family="'Microsoft YaHei', 'PingFang SC', sans-serif"
+          font-size="30" font-weight="700">
+      Important Notes
+    </text>
+
+    <!-- 右上雷达：持续旋转，正文保持静止 -->
+    <g transform="translate(866 57)">
+      <circle r="32" fill="#251D25"
+              stroke="#8A655D" stroke-opacity=".6"/>
+      <circle r="23" fill="none"
+              stroke="#D49A70" stroke-opacity=".25"/>
+      <circle r="12" fill="none"
+              stroke="#D49A70" stroke-opacity=".25"/>
+
+      <path d="M-36 0H36M0-36V36"
+            stroke="#B08B76" stroke-opacity=".25"/>
+
+      <g>
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="0" to="360"
+                          dur="4s" repeatCount="indefinite"/>
+
+        <!-- 扫描扇区 -->
+        <path d="M0 0L0-29A29 29 0 0 1 25.1-14.5Z"
+              fill="#FFBC72" fill-opacity=".2"/>
+
+        <!-- 扫描指针 -->
+        <path d="M0 0V-29"
+              stroke="#FFD99D" stroke-width="2"/>
+
+        <!-- 外环高亮弧 -->
+        <path d="M0-32A32 32 0 0 1 27.7-16"
+              fill="none" stroke="url(#warning)"
+              stroke-width="2.5" stroke-linecap="round"/>
+
+        <circle cy="-32" r="3"
+                fill="#FFF1CD" filter="url(#glow)"/>
+      </g>
+
+      <circle r="3" fill="#FFD699"/>
+    </g>
+
+    <!-- 标题分隔线 -->
+    <path d="M38 108H922"
+          stroke="#A17B6D" stroke-opacity=".35"/>
+
+    <!-- 三条信息的底板 -->
+    <g fill="#241D25" stroke="#71534F" stroke-opacity=".4">
+      <rect x="34" y="122" width="892" height="34" rx="7"/>
+      <rect x="34" y="166" width="892" height="34" rx="7"/>
+      <rect x="34" y="210" width="892" height="34" rx="7"/>
+    </g>
+
+    <!-- 左侧状态条错峰呼吸 -->
+    <g fill="#FFC477">
+      <rect x="34" y="130" width="3" height="18" rx="1.5">
+        <animate attributeName="opacity"
+                 values=".2;1;.2;.2"
+                 keyTimes="0;.2;.45;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="34" y="174" width="3" height="18" rx="1.5">
+        <animate attributeName="opacity"
+                 values=".2;.2;1;.2;.2"
+                 keyTimes="0;.25;.45;.7;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="34" y="218" width="3" height="18" rx="1.5">
+        <animate attributeName="opacity"
+                 values=".2;.2;1;.2"
+                 keyTimes="0;.55;.75;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- 正文：始终清晰可读，不参与动画 -->
+    <g font-family="'Microsoft YaHei', 'PingFang SC', sans-serif"
+       font-size="16" fill="#EADED5">
+      <circle cx="49" cy="139" r="3" fill="#FFC477"/>
+      <text x="64" y="145">
+        If an error appears, first check whether a fallback is already working.
+      </text>
+
+      <circle cx="49" cy="183" r="3" fill="#FFC477"/>
+      <text x="64" y="189">
+        Setting the default player uses the registry; this feature is optional.
+      </text>
+
+      <circle cx="49" cy="227" r="3" fill="#FF8C93"/>
+      <text x="64" y="233">
+        No forced C: drive writes or default-player registry entries.
+      </text>
+    </g>
+
+    <!-- 右侧状态光点，错峰闪耀 -->
+    <g filter="url(#glow)">
+      <circle cx="903" cy="139" r="4" fill="#FFD391">
+        <animate attributeName="opacity"
+                 values=".2;1;.2;.2"
+                 keyTimes="0;.2;.45;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="903" cy="183" r="4" fill="#FFD391">
+        <animate attributeName="opacity"
+                 values=".2;.2;1;.2;.2"
+                 keyTimes="0;.25;.45;.7;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="903" cy="227" r="4" fill="#FF98A3">
+        <animate attributeName="opacity"
+                 values=".2;.2;1;.2"
+                 keyTimes="0;.55;.75;1"
+                 dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- 全宽时间轴 -->
+    <path d="M38 254H922"
+          stroke="url(#warning)" stroke-opacity=".3"/>
+
+    <!-- 流光从左向右横穿整张卡片 -->
+    <rect x="38" y="252.5" width="140" height="3"
+          rx="1.5" fill="url(#trail)">
+      <animate attributeName="x"
+               from="38" to="782"
+               dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+               values="0;1;1;0"
+               keyTimes="0;.08;.92;1"
+               dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- 流光前端高亮点，与拖尾同步 -->
+    <circle cx="178" cy="254" r="3"
+            fill="#FFF0C5" filter="url(#glow)">
+      <animate attributeName="cx"
+               from="178" to="922"
+               dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+               values="0;1;1;0"
+               keyTimes="0;.08;.92;1"
+               dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
