@@ -1,5 +1,7 @@
 <div align="center">
 
+**简体中文** · [English](./README.en.md)
+
 <img src="./assets/chronooptics-banner.svg" width="100%" alt="ChronoOptics — Windows 视频播放器">
 
 <br><br>
@@ -48,4 +50,3 @@
 ## 已知限制
 
 <img src="./assets/known-limitations.svg" width="100%" alt="ChronoOptics 0.1.32 已知限制">
-
