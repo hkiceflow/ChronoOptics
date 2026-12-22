@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "chronooptics/0.1.32": {
+        "dependencies": {
+          "ChronoOptics.Core": "0.1.32"
+        },
+        "runtime": {
+          "chronooptics.dll": {}
+        }
+      },
+      "ChronoOptics.Core/0.1.32": {
+        "runtime": {
+          "ChronoOptics.Core.dll": {
+            "assemblyVersion": "0.1.32",
+            "fileVersion": "0.1.32.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "chronooptics/0.1.32": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ChronoOptics.Core/0.1.32": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
