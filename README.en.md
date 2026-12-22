@@ -11,6 +11,8 @@
 
 <br><br>
 
+[简体中文](./README.md) · **English**
+
 [Project Overview](#project-overview) · [Important Notes](#important-notes) · [Core Features](#core-features) · [Quick Start](#quick-start) · [Configuration and Customization](#configuration-and-customization) · [Known Limitations](#known-limitations)
 
 </div>
@@ -48,4 +50,3 @@
 ## Known Limitations
 
 <img src="./assets/known-limitations-en.svg" width="100%" alt="ChronoOptics 0.1.32 Known Limitations">
-
