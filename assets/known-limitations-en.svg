@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="960" height="360" viewBox="0 0 960 360"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Known Limitations</title>
+  <desc id="desc">ChronoOptics 0.1.32 shader, interpolation, configuration, and system limitations</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a101b"/>
+      <stop offset="1" stop-color="#151729"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#52e7d1"/>
+      <stop offset=".55" stop-color="#69b9ff"/>
+      <stop offset="1" stop-color="#ad86ff"/>
+    </linearGradient>
+
+    <linearGradient id="warning" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffc477"/>
+      <stop offset="1" stop-color="#ff8294"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none"
+            stroke="#a8c2e2" stroke-opacity=".045"/>
+    </pattern>
+
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frame">
+      <rect width="960" height="360" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="360" fill="url(#background)"/>
+    <rect width="960" height="360" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="358" rx="17"
+          fill="none" stroke="#53627d" stroke-opacity=".55"/>
+
+    <!-- 顶部标识 -->
+    <circle cx="40" cy="38" r="4" fill="#62ead7">
+      <animate attributeName="opacity"
+               values=".35;1;.35"
+               dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="r"
+               values="3;5;3"
+               dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="58" y="44"
+          fill="#92a9c2"
+          font-family="Consolas, 'Courier New', monospace"
+          font-size="12" letter-spacing="2.5">
+      08 / KNOWN LIMITATIONS · v0.1.32
+    </text>
+
+    <text x="38" y="91"
+          fill="#f0f5ff"
+          font-family="'Microsoft YaHei', 'PingFang SC', sans-serif"
+          font-size="29" font-weight="700">
+      Known Limitations
+    </text>
+
+    <text x="922" y="84" text-anchor="end"
+          fill="#8597b0"
+          font-family="Consolas, 'Courier New', monospace"
+          font-size="11" letter-spacing="1.5">
+      PLEASE NOTE
+    </text>
+
+    <path d="M38 108H922" stroke="#60738e" stroke-opacity=".4"/>
+    <path d="M38 108H168" stroke="#56e7d3" stroke-width="2"/>
+
+    <!-- 限制条目底板 -->
+    <g fill="#101a28" stroke="#495b74" stroke-opacity=".55">
+      <rect x="38" y="125" width="426" height="70" rx="9"/>
+      <rect x="496" y="125" width="426" height="70" rx="9"/>
+      <rect x="38" y="207" width="426" height="70" rx="9"/>
+      <rect x="496" y="207" width="426" height="70" rx="9"/>
+    </g>
+
+    <!-- 角标装饰线 -->
+    <g fill="none" stroke="url(#accent)" stroke-width="2">
+      <path d="M38 142V135Q38 125 48 125H132"/>
+      <path d="M496 142V135Q496 125 506 125H590"/>
+      <path d="M38 224V217Q38 207 48 207H132"/>
+      <path d="M496 224V217Q496 207 506 207H590"/>
+    </g>
+
+    <!-- 条目 1 -->
+    <circle cx="62" cy="151" r="11"
+            fill="#392a25" stroke="#ffc477" stroke-opacity=".7"/>
+    <text x="62" y="155" text-anchor="middle"
+          fill="#ffd28d" font-family="Consolas, monospace" font-size="11">01</text>
+    <text x="84" y="151" fill="#e8effb"
+          font-family="'Microsoft YaHei', sans-serif"
+          font-size="14" font-weight="700">Shader Support</text>
+    <text x="54" y="177" fill="#a8b7cb"
+          font-family="'Microsoft YaHei', sans-serif" font-size="12">
+      <tspan x="54">Shader support is limited to the 0.1.32 feature set;</tspan>
+      <tspan x="54" dy="17">the later FX / FXH pipeline is not included.</tspan>
+    </text>
+
+    <!-- 条目 2 -->
+    <circle cx="520" cy="151" r="11"
+            fill="#20243b" stroke="#9c8bff" stroke-opacity=".7"/>
+    <text x="520" y="155" text-anchor="middle"
+          fill="#c6baff" font-family="Consolas, monospace" font-size="11">02</text>
+    <text x="542" y="151" fill="#e8effb"
+          font-family="'Microsoft YaHei', sans-serif"
+          font-size="14" font-weight="700">Interpolation &amp; Performance</text>
+    <text x="512" y="177" fill="#a8b7cb"
+          font-family="'Microsoft YaHei', sans-serif" font-size="12">
+      <tspan x="512">Off by default. Smoothness depends on media,</tspan>
+      <tspan x="512" dy="17">target frame rate, settings, and hardware.</tspan>
+    </text>
+
+    <!-- 条目 3 -->
+    <circle cx="62" cy="233" r="11"
+            fill="#182b35" stroke="#63c9ef" stroke-opacity=".7"/>
+    <text x="62" y="237" text-anchor="middle"
+          fill="#a9e6ff" font-family="Consolas, monospace" font-size="11">03</text>
+    <text x="84" y="233" fill="#e8effb"
+          font-family="'Microsoft YaHei', sans-serif"
+          font-size="14" font-weight="700">Configuration &amp; Extensions</text>
+    <text x="54" y="259" fill="#a8b7cb"
+          font-family="'Microsoft YaHei', sans-serif" font-size="12">
+      <tspan x="54">Config format compatibility does not guarantee</tspan>
+      <tspan x="54" dy="17">every option, script, or extension will work.</tspan>
+    </text>
+
+    <!-- 条目 4 -->
+    <circle cx="520" cy="233" r="11"
+            fill="#30252e" stroke="#ff8998" stroke-opacity=".7"/>
+    <text x="520" y="237" text-anchor="middle"
+          fill="#ffb1bb" font-family="Consolas, monospace" font-size="11">04</text>
+    <text x="542" y="233" fill="#e8effb"
+          font-family="'Microsoft YaHei', sans-serif"
+          font-size="14" font-weight="700">Display &amp; System Settings</text>
+    <text x="512" y="259" fill="#a8b7cb"
+          font-family="'Microsoft YaHei', sans-serif" font-size="12">
+      <tspan x="512">Color output depends on the display and driver;</tspan>
+      <tspan x="512" dy="17">setting the default player needs user confirmation.</tspan>
+    </text>
+
+    <!-- 底部状态扫描线 -->
+    <path d="M38 300H922" stroke="#43546b" stroke-opacity=".55"/>
+
+    <rect x="38" y="298.5" width="150" height="3"
+          rx="1.5" fill="url(#accent)">
+      <animate attributeName="x"
+               values="38;772;38"
+               dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- 雷达持续旋转 -->
+    <g transform="translate(61 330)">
+      <circle r="13" fill="none"
+              stroke="#586d87" stroke-opacity=".65"/>
+      <circle r="6" fill="none"
+              stroke="#586d87" stroke-opacity=".45"/>
+
+      <g>
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="0" to="360"
+                          dur="5s" repeatCount="indefinite"/>
+        <path d="M0 0L0-13A13 13 0 0 1 11-6.5Z"
+              fill="#64e9d5" fill-opacity=".35"/>
+        <path d="M0 0V-13"
+              stroke="#83f3df" stroke-width="1.5"/>
+      </g>
+
+      <circle r="2.5" fill="#83f3df" filter="url(#glow)"/>
+    </g>
+
+    <text x="84" y="334"
+          fill="#91a8c0"
+          font-family="'Microsoft YaHei', sans-serif"
+          font-size="12">
+      For issues, include version, system, repro steps, and sanitized diagnostics.
+    </text>
+
+    <text x="922" y="335" text-anchor="end"
+          fill="#7186a0"
+          font-family="Consolas, 'Courier New', monospace"
+          font-size="10" letter-spacing="1">
+      STATUS / EARLY VERSION
+    </text>
+
+    <!-- 边缘流动光点 -->
+    <circle r="3" fill="#8cf3df" filter="url(#glow)">
+      <animateMotion path="M38 350H922"
+                     dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
