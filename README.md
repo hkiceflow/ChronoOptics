@@ -44,3 +44,8 @@
 ## 命令行
 
 <img src="./assets/command-line.svg" width="100%" alt="ChronoOptics 命令行选项">
+
+## 已知限制
+
+<img src="./assets/known-limitations.svg" width="100%" alt="ChronoOptics 0.1.32 已知限制">
+
