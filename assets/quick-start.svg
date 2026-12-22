@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">快速开始</title>
+  <desc id="desc">下载、解压、启动 ChronoOptics 并打开媒体文件</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08111d"/><stop offset="1" stop-color="#111a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#50e6d2"/><stop offset=".55" stop-color="#62baff"/><stop offset="1" stop-color="#aa84ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8c2e2" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="960" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="960" height="300" fill="url(#bg)"/>
+    <rect width="960" height="300" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="298" rx="17" fill="none" stroke="#506782" stroke-opacity=".55"/>
+
+    <circle cx="40" cy="39" r="4" fill="#53ecd6" filter="url(#glow)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="59" y="45" fill="#91a9c4" font-family="Consolas,monospace" font-size="13" letter-spacing="3">04 / QUICK START</text>
+    <text x="38" y="94" fill="#f1f7ff" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="700">快速开始</text>
+    <path d="M38 111H922" stroke="#617a98" stroke-opacity=".35"/>
+    <path d="M38 111H164" stroke="#52e8d4" stroke-width="2"/>
+
+    <!-- 流动步骤线 -->
+    <path d="M117 165H843" stroke="#40546d" stroke-width="2"/>
+    <path d="M117 165H843" stroke="url(#accent)" stroke-width="2" stroke-dasharray="70 656">
+      <animate attributeName="stroke-dashoffset" from="0" to="-726" dur="4s" repeatCount="indefinite"/>
+    </path>
+
+    <g font-family="'Microsoft YaHei',sans-serif">
+      <circle cx="117" cy="165" r="24" fill="#102a32" stroke="#51e7d4" stroke-width="2"/>
+      <text x="117" y="171" text-anchor="middle" fill="#a1f4e8" font-size="17" font-weight="700">01</text>
+      <text x="117" y="214" text-anchor="middle" fill="#e5effc" font-size="16">下载便携包</text>
+      <text x="117" y="239" text-anchor="middle" fill="#8fa6c0" font-size="12">Releases 页面</text>
+
+      <circle cx="359" cy="165" r="24" fill="#122638" stroke="#63baff" stroke-width="2"/>
+      <text x="359" y="171" text-anchor="middle" fill="#b2ddff" font-size="17" font-weight="700">02</text>
+      <text x="359" y="214" text-anchor="middle" fill="#e5effc" font-size="16">完整解压</text>
+      <text x="359" y="239" text-anchor="middle" fill="#8fa6c0" font-size="12">放入可写目录</text>
+
+      <circle cx="601" cy="165" r="24" fill="#202139" stroke="#a78aff" stroke-width="2"/>
+      <text x="601" y="171" text-anchor="middle" fill="#d0bdff" font-size="17" font-weight="700">03</text>
+      <text x="601" y="214" text-anchor="middle" fill="#e5effc" font-size="16">启动程序</text>
+      <text x="601" y="239" text-anchor="middle" fill="#8fa6c0" font-size="12">运行 chronooptics.exe</text>
+
+      <circle cx="843" cy="165" r="24" fill="#15302f" stroke="#70e7ce" stroke-width="2"/>
+      <text x="843" y="171" text-anchor="middle" fill="#b2f7e7" font-size="17" font-weight="700">04</text>
+      <text x="843" y="214" text-anchor="middle" fill="#e5effc" font-size="16">打开媒体</text>
+      <text x="843" y="239" text-anchor="middle" fill="#8fa6c0" font-size="12">拖入窗口或使用打开命令</text>
+    </g>
+
+    <text x="38" y="278" fill="#8198b2" font-family="'Microsoft YaHei',sans-serif" font-size="12">
+      请完整解压；不要单独移动可执行文件。便携配置位于程序旁的 portable_config。
+    </text>
+    <circle r="3" fill="#75f0db" filter="url(#glow)">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M117 165H843"/>
+    </circle>
+  </g>
+</svg>
