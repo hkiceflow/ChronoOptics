@@ -23,7 +23,7 @@
 
 ## 注意事项
 
-<img src="./assets/notice-panel.svg" width="100%" alt="ChronoOptics 注意事项">
+<img src="./assets/notice-panel.svg?v=2" width="100%" alt="ChronoOptics 注意事项">
 
 ## 核心功能
 
