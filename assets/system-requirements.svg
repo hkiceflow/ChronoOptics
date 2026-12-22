@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">系统要求</title>
+  <desc id="desc">Windows 10 21H2 x64、兼容显卡与驱动，以及可选 .NET 8 Desktop Runtime</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#08111d"/><stop offset="1" stop-color="#111a2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#50e6d2"/><stop offset=".5" stop-color="#62baff"/><stop offset="1" stop-color="#aa84ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8c2e2" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="960" height="260" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="960" height="260" fill="url(#bg)"/>
+    <rect width="960" height="260" fill="url(#grid)"/>
+    <rect x="1" y="1" width="958" height="258" rx="17" fill="none" stroke="#506782" stroke-opacity=".55"/>
+
+    <circle cx="40" cy="39" r="4" fill="#53ecd6" filter="url(#glow)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="59" y="45" fill="#91a9c4" font-family="Consolas,monospace" font-size="13" letter-spacing="3">05 / SYSTEM REQUIREMENTS</text>
+    <text x="38" y="94" fill="#f1f7ff" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="700">系统要求</text>
+    <path d="M38 111H922" stroke="#617a98" stroke-opacity=".35"/>
+    <path d="M38 111H164" stroke="#52e8d4" stroke-width="2"/>
+
+    <g font-family="'Microsoft YaHei',sans-serif">
+      <rect x="38" y="132" width="278" height="88" rx="10" fill="#101c2b" stroke="#506b88" stroke-opacity=".6"/>
+      <rect x="38" y="132" width="4" height="88" rx="2" fill="#53e5d2"/>
+      <text x="58" y="160" fill="#8fa8c4" font-size="12" letter-spacing="1">OPERATING SYSTEM</text>
+      <text x="58" y="190" fill="#e8f2ff" font-size="17" font-weight="700">Windows 10 21H2 x64</text>
+      <text x="58" y="209" fill="#9cafc7" font-size="12">或更新版本</text>
+
+      <rect x="341" y="132" width="278" height="88" rx="10" fill="#101c2b" stroke="#506b88" stroke-opacity=".6"/>
+      <rect x="341" y="132" width="4" height="88" rx="2" fill="#65b9ff"/>
+      <text x="361" y="160" fill="#8fa8c4" font-size="12" letter-spacing="1">GRAPHICS</text>
+      <text x="361" y="190" fill="#e8f2ff" font-size="17" font-weight="700">兼容的 x64 显卡</text>
+      <text x="361" y="209" fill="#9cafc7" font-size="12">并安装适用的显卡驱动</text>
+
+      <rect x="644" y="132" width="278" height="88" rx="10" fill="#101c2b" stroke="#506b88" stroke-opacity=".6"/>
+      <rect x="644" y="132" width="4" height="88" rx="2" fill="#ab87ff"/>
+      <text x="664" y="160" fill="#8fa8c4" font-size="12" letter-spacing="1">RUNTIME · IF NEEDED</text>
+      <text x="664" y="190" fill="#e8f2ff" font-size="17" font-weight="700">.NET 8 Desktop Runtime</text>
+      <text x="664" y="209" fill="#9cafc7" font-size="12">x64 · 仅在程序提示缺失时安装</text>
+    </g>
+
+    <path d="M38 239H922" stroke="url(#accent)" stroke-opacity=".5"/>
+    <path d="M38 239H180" stroke="url(#accent)" stroke-width="2" stroke-dasharray="40 102">
+      <animate attributeName="stroke-dashoffset" from="0" to="-142" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
