@@ -1,7 +1,5 @@
 <div align="center">
 
-**简体中文** · [English](./README.en.md)
-
 <img src="./assets/chronooptics-banner.svg" width="100%" alt="ChronoOptics — Windows 视频播放器">
 
 <br><br>
@@ -10,6 +8,8 @@
 <img alt="Windows x64" src="https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-65A9FF?style=for-the-badge&labelColor=111827">
 <img alt=".NET 8" src="https://img.shields.io/badge/.NET-8.0-A995FF?style=for-the-badge&labelColor=111827">
 <img alt="Alpha" src="https://img.shields.io/badge/STATUS-ALPHA-FFBE76?style=for-the-badge&labelColor=111827">
+
+**简体中文** · [English](./README.en.md)
 
 <br><br>
 
